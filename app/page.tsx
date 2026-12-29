@@ -1,3 +1,5 @@
+import ScrollMotion from "./components/ScrollMotion";
+
 const capabilities = [
   { number: "01", title: "AI & Automation", description: "Agentes, asistentes y automatizaciones que reducen tareas repetitivas y mejoran decisiones." },
   { number: "02", title: "Custom Software", description: "Aplicaciones y herramientas internas diseñadas alrededor de cómo funciona tu negocio." },
