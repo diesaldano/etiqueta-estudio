@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://tagstudio.com/sitemap.xml
+# Add the sitemap directive after the production domain is confirmed.
